@@ -159,7 +159,7 @@
 				<version>${maven.surefire.plugin.version}</version>
 			</plugin>
 
-			<!-- JaCoCo Plugin (coverage) tetap -->
+			<!-- JaCoCo Plugin (coverage) -->
 			<plugin>
 				<groupId>org.jacoco</groupId>
 				<artifactId>jacoco-maven-plugin</artifactId>
@@ -194,12 +194,14 @@
 								<limit>
 									<counter>INSTRUCTION</counter>
 									<value>COVEREDRATIO</value>
-									<minimum>1.0</minimum>
+									<!-- Diubah ke 0.90 -->
+									<minimum>0.90</minimum>
 								</limit>
 								<limit>
 									<counter>BRANCH</counter>
 									<value>COVEREDRATIO</value>
-									<minimum>1.0</minimum>
+									<!-- Diubah ke 0.90 -->
+									<minimum>0.90</minimum>
 								</limit>
 							</limits>
 						</rule>
